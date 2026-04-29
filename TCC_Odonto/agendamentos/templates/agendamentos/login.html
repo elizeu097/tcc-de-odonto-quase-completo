@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - DentaFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 h-screen flex items-center justify-center p-4 font-sans">
+
+    <div class="bg-white p-10 rounded-3xl shadow-xl shadow-slate-200 max-w-md w-full border border-slate-100">
+        
+        <div class="text-center mb-10">
+            <div class="bg-blue-600 w-16 h-16 rounded-2xl flex items-center justify-center text-white mx-auto mb-4 shadow-lg shadow-blue-200">
+                <i class="fas fa-wave-square text-3xl"></i>
+            </div>
+            <h1 class="text-3xl font-black text-slate-800 tracking-tight">DentaFlow</h1>
+            <p class="text-slate-500 mt-2 font-medium">Gestão Odontológica Inteligente</p>
+        </div>
+
+        <div class="space-y-6">
+            <div class="p-1">
+                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest ml-1 mb-2">Área Administrativa</p>
+                <a href="{% url 'lista_clinicas' %}" 
+                   class="flex items-center justify-center w-full bg-slate-900 hover:bg-blue-600 text-white font-bold py-4 px-4 rounded-2xl transition-all duration-300 shadow-lg hover:shadow-blue-200">
+                    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" class="w-5 h-5 mr-3 bg-white rounded-full p-0.5">
+                    Entrar como Profissional
+                </a>
+            </div>
+
+            <div class="relative flex py-2 items-center">
+                <div class="flex-grow border-t border-slate-100"></div>
+                <span class="flex-shrink mx-4 text-slate-300 text-xs font-bold uppercase tracking-widest">ou</span>
+                <div class="flex-grow border-t border-slate-100"></div>
+            </div>
+
+            <div class="p-1">
+                <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest ml-1 mb-2">Área do Cliente</p>
+                <a href="{% url 'meus_agendamentos' %}" 
+                   class="flex items-center justify-center w-full bg-white border-2 border-slate-100 text-slate-600 font-bold py-4 px-4 rounded-2xl hover:border-blue-400 hover:text-blue-600 transition-all duration-300">
+                    <i class="fas fa-tooth mr-3 text-blue-500"></i>
+                    Acessar Portal do Paciente
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center border-t border-slate-50 pt-6">
+            <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold italic">
+                &copy; 2026 DentaFlow Manager &bull; Tecnologia para Odontologia
+            </p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+</body>
+</html>
